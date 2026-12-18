@@ -134,6 +134,10 @@ const config = {
             from: "/blog/pants-2-28-released",
             to: "/blog/2025/09/08/pants-2-28",
           },
+          {
+            from: "/versions",
+            to: "https://github.com/pantsbuild/pants/tags",
+          },
         ],
         createRedirects(existingPath) {
           if (existingPath.startsWith("/dev/")) {
@@ -216,10 +220,6 @@ const config = {
           type: "docsVersionDropdown",
           position: "right",
           dropdownActiveClassDisabled: true,
-          dropdownItemsAfter: [
-            { type: "html", value: '<hr class="dropdown-separator">' },
-            { to: "/versions", label: "All Versions" },
-          ],
         },
         {
           type: "dropdown",
